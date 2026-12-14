@@ -1,0 +1,8 @@
+# Resultados de simulación de LTspice: se regeneran al correr
+*.raw
+*.log
+*.net
+*.db
+
+# Configuración personal de LTspice, no es del proyecto
+KeyboardShortcutsBackup_*.txt
